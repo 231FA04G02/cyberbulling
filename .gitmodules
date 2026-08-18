@@ -1,0 +1,12 @@
+[submodule "chatbot cyberbulling/cyberbully_chatbot"]
+	path = chatbot cyberbulling/cyberbully_chatbot
+	url = https://github.com/Krna07/cyberbully_chatbot.git
+[submodule "cyberbulling backend/cyberbully_Backend"]
+	path = cyberbulling backend/cyberbully_Backend
+	url = https://github.com/Krna07/cyberbully_Backend.git
+[submodule "cyberbulling ml services/cyberbully_ml_services"]
+	path = cyberbulling ml services/cyberbully_ml_services
+	url = https://github.com/Krna07/cyberbully_ml_services.git
+[submodule "cyberbulling UI/cyberbulling"]
+	path = cyberbulling UI/cyberbulling
+	url = https://github.com/Krna07/cyberbulling.git
